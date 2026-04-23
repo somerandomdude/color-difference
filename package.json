@@ -1,0 +1,30 @@
+{
+  "name": "color-diff",
+  "version": "1.0.0",
+  "description": "Compute CIEDE2000 perceptual color difference between two colors via CLI or Node.js module",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "color-diff": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "color-name": "^2.0.0"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^2.0.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.3.0"
+  },
+  "license": "MIT",
+  "keywords": ["color", "ciede2000", "delta-e", "cli", "color-difference"]
+}
